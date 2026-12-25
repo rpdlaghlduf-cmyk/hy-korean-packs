@@ -2,6 +2,9 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [Blender 5.2.6](./packs/blender/blender/5.2.6/Blender-5.2.6-HY-KO.zip) · 한국어 보완팩 · 키맵 입력 이름 17개와 패널 고정 안내 1개 · [원본](https://download.blender.org/release/Blender5.2/blender-5.2.6-windows-x64.zip)
+- [AntiDupl.NET v2.3.13](./packs/ermig1979/AntiDupl/v2.3.13/AntiDupl.NET-2.3.13-HY-KO.zip) · 한국어 언어팩 · 사진 검색, 비교, 미리 보기 등 237개 번역 · [원본](https://github.com/ermig1979/AntiDupl/releases/tag/v2.3.13)
+- [CherryTree v1.7.4](./packs/giuspen/cherrytree/v1.7.4/CherryTree-1.7.4-HY-KO.zip) · 한국어 보완팩 · 트리와 검색 등 97개 문구 개선 · [원본](https://github.com/giuspen/cherrytree/releases/tag/v1.7.4)
 - [Quod Libet 4.7.1](./packs/quodlibet/quodlibet/4.7.1/QuodLibet-4.7.1-HY-KO.zip) · 한국어 보완팩 · 대기열, 검색, 재생 등 254개 추가 · [원본](https://github.com/quodlibet/quodlibet/releases/tag/release-4.7.1)
 - [LazPaint v7.3](./packs/bgrabitmap/lazpaint/v7.3/LazPaint-7.3-HY-KO.zip) · 한국어 언어팩 · 본체 850개와 보조 리소스 42개 · [원본](https://github.com/bgrabitmap/lazpaint/releases/tag/v7.3)
 - [KeePassXC 2.8.0](./packs/keepassxreboot/keepassxc/2.8.0/KeePassXC-2.8.0-HY-KO.zip) · 한국어 보완팩 · 6곳에 빠진 4개 문구 추가 · [원본](https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0)

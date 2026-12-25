@@ -130,3 +130,6 @@ dcfb8821528984c4a1c362e1aa7906271352996d3c468bff3516adeace5dbb9a  packs/bcuninst
 aab06cfb55665fbb4cfa894261894f29261c605b6f0d9b9a3b9ba7834f980cad  packs/henrypp/memreduct/v.3.5.2/MemReduct-3.5.2-HY-KO.zip
 513a0b0978c629c8f06b3079c2a809035efba447b38a43a1084ca23cf16557f4  packs/quodlibet/quodlibet/4.7.1/QuodLibet-4.7.1-HY-KO.zip
 fe2413da07bfb6cd2c41fc7f1b69e878d3ffe9c52cadb8af4018868686d26614  packs/bgrabitmap/lazpaint/v7.3/LazPaint-7.3-HY-KO.zip
+daca820ddb1ffb45c5d5c177f0a03beb1a38a7902bd69d38ad0bcbb61061adac  packs/blender/blender/5.2.6/Blender-5.2.6-HY-KO.zip
+334d68dff9648acf9e6634ee7c35f8379994d8330c71c55b4f28b7cd52756ed7  packs/ermig1979/AntiDupl/v2.3.13/AntiDupl.NET-2.3.13-HY-KO.zip
+4bfed385d4915f209e7ccf80e81dd7e314e026a8eef1832a514c5160026f113b  packs/giuspen/cherrytree/v1.7.4/CherryTree-1.7.4-HY-KO.zip
