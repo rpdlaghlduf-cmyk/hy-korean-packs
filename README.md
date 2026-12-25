@@ -2,6 +2,9 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [OpenBoard 1.7.7](./packs/OpenBoard-org/OpenBoard/1.7.7/OpenBoard-1.7.7-HY-KO.zip) · 한국어 보완팩 · 배경 격자와 PDF 출력, 문서와 단축키 등 70개 추가 · [원본](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.7.7)
+- [GnuCash 5.18](./packs/gnucash/gnucash/5.18/GnuCash-5.18-HY-KO-Charts.zip) · Windows 설치판 · 선 차트 점 모양과 도구 설명 등 30개 문구 보완 · [원본](https://github.com/gnucash/gnucash/releases/tag/5.18)
+- [Synfig Studio v1.4.5](./packs/synfig/synfig/v1.4.5/SynfigStudio-1.4.5-HY-KO.zip) · 한국어 보완팩 · 단축키, 모서리, 뼈대 연결 등 24개 추가 · [원본](https://github.com/synfig/synfig/releases/tag/v1.4.5)
 - [Hydrogen 1.2.7](./packs/hydrogen-music/hydrogen/1.2.7/Hydrogen-1.2.7-HY-KO.zip) · 부분 한글팩 · 메뉴와 재생 제어, 자동 저장 설정 등 209개 번역 · [원본](https://github.com/hydrogen-music/hydrogen/releases/tag/1.2.7)
 - [Freeplane release-1.13.5](./packs/freeplane/freeplane/release-1.13.5/Freeplane-1.13.5-HY-KO.zip) · 한국어 보완팩 · 개요 패널, 노드 선택, 보기 설정 등 97개 추가 · [원본](https://github.com/freeplane/freeplane/releases/tag/release-1.13.5)
 - [PrusaSlicer 2.9.8](./packs/Prusa3D/PrusaSlicer/2.9.8/PrusaSlicer-2.9.8-HY-KO.zip) · 한국어 보완팩 · 설정 스냅샷과 프로젝트 메뉴 56개 보완 · [원본](https://github.com/Prusa3D/PrusaSlicer/releases/tag/version_2.9.8)
