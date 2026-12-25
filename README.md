@@ -2,6 +2,10 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [LibreCAD v2.2.1.6](./packs/LibreCAD/LibreCAD/v2.2.1.6/LibreCAD-2.2.1.6-HY-KO.zip) · 한국어 보완팩 · 도형, 색상, 파일, 편집 명칭 66개 번역 · [원본](https://github.com/LibreCAD/LibreCAD/releases/tag/v2.2.1.6)
+- [LMMS 1.2.2](./packs/LMMS/lmms/1.2.2/LMMS-1.2.2-HY-KO.zip) · 한국어 보완팩 · 피아노-롤, 오토메이션, 설정과 내보내기 등 76개 추가 · [원본](https://github.com/LMMS/lmms/releases/tag/v1.2.2)
+- [GoldenDict-ng v26.11.3](./packs/xiaoyifang/goldendict-ng/v26.11.3/GoldenDict-ng-26.11.3-HY-KO.zip) · 한국어 보완팩 · 본문 검색, 즐겨찾기, 검색 기록 등 66개 교정 · [원본](https://github.com/xiaoyifang/goldendict-ng/releases/tag/v26.11.3)
+- [Duplicati v2.4.1.2_stable_2026-11-30](./packs/duplicati/duplicati/v2.4.1.2_stable_2026-11-30/Duplicati-2.4.1.2-HY-KO.zip) · Windows x64 GUI ZIP 전용 · 백업 예약과 저장소, 복원 테스트 등 199개 문구 보완 · [원본](https://github.com/duplicati/duplicati/releases/tag/v2.4.1.2_stable_2026-11-30)
 - [RawTherapee 5.13](./packs/RawTherapee/RawTherapee/5.13/RawTherapee-5.13-HY-KO.zip) · 한국어 보완팩 · 크기 조정과 색상 관리 등 546개 번역 · [원본](https://github.com/RawTherapee/RawTherapee/releases/tag/5.13)
 - [Money Manager Ex v1.9.5](./packs/moneymanagerex/moneymanagerex/v1.9.5/MoneyManagerEx-1.9.5-HY-KO.zip) · 한국어 보완팩 · 거래 입력과 동기화 등 미번역 58개 추가 · [원본](https://github.com/moneymanagerex/moneymanagerex/releases/tag/v1.9.5)
 - [TeXstudio 4.9.10](./packs/texstudio-org/texstudio/4.9.10/TeXstudio-4.9.10-HY-KO.zip) · 한국어 보완팩 · 설정, 빌드 및 PDF 등 79개 추가, 미번역 1,242개 · [원본](https://github.com/texstudio-org/texstudio/releases/tag/4.9.10)
