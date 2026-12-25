@@ -2,6 +2,10 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [RawTherapee 5.13](./packs/RawTherapee/RawTherapee/5.13/RawTherapee-5.13-HY-KO.zip) · 한국어 보완팩 · 크기 조정과 색상 관리 등 546개 번역 · [원본](https://github.com/RawTherapee/RawTherapee/releases/tag/5.13)
+- [Money Manager Ex v1.9.5](./packs/moneymanagerex/moneymanagerex/v1.9.5/MoneyManagerEx-1.9.5-HY-KO.zip) · 한국어 보완팩 · 거래 입력과 동기화 등 미번역 58개 추가 · [원본](https://github.com/moneymanagerex/moneymanagerex/releases/tag/v1.9.5)
+- [TeXstudio 4.9.10](./packs/texstudio-org/texstudio/4.9.10/TeXstudio-4.9.10-HY-KO.zip) · 한국어 보완팩 · 설정, 빌드 및 PDF 등 79개 추가, 미번역 1,242개 · [원본](https://github.com/texstudio-org/texstudio/releases/tag/4.9.10)
+- [MusicBrainz Picard release-3.0.6](./packs/metabrainz/picard/release-3.0.6/MusicBrainz-Picard-3.0.6-HY-KO-Metadata.zip) · 설치판 전용 · 아티스트 이름과 앨범·트랙 제목 등 메타데이터 설정 18개 보완 · [원본](https://picard.musicbrainz.org/downloads/)
 - [Blender 5.2.6](./packs/blender/blender/5.2.6/Blender-5.2.6-HY-KO.zip) · 한국어 보완팩 · 키맵 입력 이름 17개와 패널 고정 안내 1개 · [원본](https://download.blender.org/release/Blender5.2/blender-5.2.6-windows-x64.zip)
 - [AntiDupl.NET v2.3.13](./packs/ermig1979/AntiDupl/v2.3.13/AntiDupl.NET-2.3.13-HY-KO.zip) · 한국어 언어팩 · 사진 검색, 비교, 미리 보기 등 237개 번역 · [원본](https://github.com/ermig1979/AntiDupl/releases/tag/v2.3.13)
 - [CherryTree v1.7.4](./packs/giuspen/cherrytree/v1.7.4/CherryTree-1.7.4-HY-KO.zip) · 한국어 보완팩 · 트리와 검색 등 97개 문구 개선 · [원본](https://github.com/giuspen/cherrytree/releases/tag/v1.7.4)

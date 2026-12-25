@@ -133,3 +133,7 @@ fe2413da07bfb6cd2c41fc7f1b69e878d3ffe9c52cadb8af4018868686d26614  packs/bgrabitm
 daca820ddb1ffb45c5d5c177f0a03beb1a38a7902bd69d38ad0bcbb61061adac  packs/blender/blender/5.2.6/Blender-5.2.6-HY-KO.zip
 334d68dff9648acf9e6634ee7c35f8379994d8330c71c55b4f28b7cd52756ed7  packs/ermig1979/AntiDupl/v2.3.13/AntiDupl.NET-2.3.13-HY-KO.zip
 4bfed385d4915f209e7ccf80e81dd7e314e026a8eef1832a514c5160026f113b  packs/giuspen/cherrytree/v1.7.4/CherryTree-1.7.4-HY-KO.zip
+341f0cf49d84eb11a24e1b838ddae5890a338661a8732afff0fd965a20b925e7  packs/RawTherapee/RawTherapee/5.13/RawTherapee-5.13-HY-KO.zip
+43025f987bea9535106deb3384c388417e2562d4227150112613e9e3c36582bf  packs/moneymanagerex/moneymanagerex/v1.9.5/MoneyManagerEx-1.9.5-HY-KO.zip
+6a58562ed90d548b878349b23c4cca2ec09253b36972d41b7a4791fc20ecb9b9  packs/texstudio-org/texstudio/4.9.10/TeXstudio-4.9.10-HY-KO.zip
+6e9dc1cff3aeda229001198de57d4dc50613bb043b5563d1aa997c872e15a21f  packs/metabrainz/picard/release-3.0.6/MusicBrainz-Picard-3.0.6-HY-KO-Metadata.zip
