@@ -102,3 +102,4 @@ a2b8c7d6f3ad956b9faf3cfbec3206d0936fdbbdfbfc6f72c7536e462fba7e7a  FocusPocus-HY-
 a4c8cc0f8fdd92321ce5ee047ab1e9663eadab153deeb43248a3052efedbf2ff  EasyHome3D-HY-KO-reference.zip
 9afb8daff7926ebe8de99fbebce97d23ecb495583c87cb739b9b2d32ed4a4928  Zed-HY-KO-reference.zip
 dd6218e4df4cead25bc135218d2107a398b6cef269d5b5a90ba46ab14d8b29f7  LightCraft-HY-KO-source.zip
+4403d473886e64506e556ee6df406bdb4a65111228e7f7cd7cfd256f2fe5d216  packs/ramonunch/altsnap/1.68/AltSnap-1.68-HY-KO.zip

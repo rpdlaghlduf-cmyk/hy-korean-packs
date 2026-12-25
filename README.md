@@ -1,5 +1,9 @@
 # HY 데스크 연구실 · 한국어 자료실
 
+## 윈도우 한글팩 새 소식
+
+- [AltSnap 1.68](./packs/ramonunch/altsnap/1.68/AltSnap-1.68-HY-KO.zip) · Windows x64 포터블용 · 공식 한국어 파일에 메뉴 12개 추가 · [원본](https://github.com/RamonUnch/AltSnap/releases/tag/1.68)
+
 [적용법과 복구 순서](https://hydesklab.wordpress.com/korean-language-packs/) · [기존 203개 프로젝트 확인표](./INDEX.md) · [ZIP별 SHA-256](./SHA256SUMS.txt)
 
 **처음이라면** 아래에서 프로그램 이름을 찾고 파일명을 눌러 ZIP을 받으세요. 압축을 풀어 한글 안내부터 읽습니다. 메뉴표는 브라우저에서 열고 Ctrl+F로 찾을 수 있습니다.
