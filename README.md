@@ -2,6 +2,8 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [JPEGView v1.3.46](./packs/sylikc/jpegview/v1.3.46/JPEGView-v1.3.46-HY-KO.zip) · 한국어 보완팩 · EXIF 표시 두 항목 보완 · [원본](https://github.com/sylikc/jpegview/releases/tag/v1.3.46)
+- [Deskflow v1.27.0](./packs/deskflow/deskflow/v1.27.0/Deskflow-v1.27.0-HY-KO.zip) · 한국어 보완팩 · 미완료 110개 검토, 44개 문구 수정 · [원본](https://github.com/deskflow/deskflow/releases/tag/v1.27.0)
 - [OBS Audio Monitor 0.10.1](./packs/exeldro/obs-audio-monitor/0.10.1/obs-audio-monitor-0.10.1-HY-KO.zip) · 한글팩 · 40개 항목 번역 · [원본](https://github.com/exeldro/obs-audio-monitor/releases/tag/0.10.1)
 - [Flow Launcher v2.1.4](./packs/flow-launcher/flow.launcher/v2.1.4/Flow.Launcher-v2.1.4-HY-KO.zip) · 한국어 보완팩 · 173개 항목 보완 · [원본](https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4)
 - [PeaZip 11.5.0](./packs/peazip/peazip/11.5.0/PeaZip-11.5.0-HY-KO.zip) · 한국어 보완팩 · 4개 항목 보완 · [원본](https://github.com/peazip/PeaZip/releases/tag/11.5.0)

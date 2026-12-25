@@ -123,3 +123,5 @@ d244075745e06b0468e0adea3b9cbb8c19d78fd94975c66cf4c722c857e8e34c  packs/nickeman
 8684d11de4ba0c59bcfe29f4c801e54751d6f40e0224f94585006975c9e064d8  packs/lively-community/lively/v2.2.1.0/lively-v2.2.1.0-HY-Menu-KO.zip
 dcfb8821528984c4a1c362e1aa7906271352996d3c468bff3516adeace5dbb9a  packs/bcuninstaller/bulk-crap-uninstaller/v6.3/Bulk-Crap-Uninstaller-v6.3-HY-Menu-KO.zip
 85ca3827d5cf9a5a995b98230bff390d05f2a9026797c232f9aaaf949b9dec0c  packs/mifi/lossless-cut/v3.70.2/lossless-cut-v3.70.2-HY-Menu-KO.zip
+51f82a7a3c9d3bfd5e72516ed19fe83138d26937963b9d87b592be64ca47526d  packs/sylikc/jpegview/v1.3.46/JPEGView-v1.3.46-HY-KO.zip
+7ffda2885a1eaa4156245859910ed0b464a72a59621835596017a8635a4d3769  packs/deskflow/deskflow/v1.27.0/Deskflow-v1.27.0-HY-KO.zip
