@@ -156,3 +156,6 @@ f8f0679a5a3694f82bca7e8deadf3c7b2bb70747ca68e4ffa3a1e238a51b33fe  packs/synfig/s
 72a0e1ea90064eed298958273cee6132ad4f08acb39e605462b9c9280fe912ba  packs/CelestiaProject/Celestia/1.6.4/Celestia-1.6.4-HY-KO.zip
 85630ee97cf221962d1820d746a161c003b65eafe2de006067ff8d7123304850  packs/OpenRefine/OpenRefine/3.10.1/OpenRefine-3.10.1-HY-KO-CSV.zip
 f8de0da16aef3454f6c8bb15b5971833ab128bafeb9a0c57cff27a5a873076b9  packs/frescobaldi/frescobaldi/4.0.8/Frescobaldi-4.0.8-HY-KO.zip
+5d5ed5b5d0c40cd979e0ae552cb23b774d318ca096f7b3d4028dfc118a32ccd9  packs/CloudCompare/CloudCompare/2.14.0/CloudCompare-2.14.0-HY-KO.zip
+d793b93e52750e05f914bc334f12d297718b1370b6b600ef4f782375edc8e7d1  packs/KDE/kdenlive/26.12.0/Kdenlive-26.12.0-HY-KO.zip
+64f8b5a9d1dd04a48ff1585800fa6b1497fb7bfb19b3b74427892cfe78a4af7a  packs/rcaelers/workrave/v1_11_6/Workrave-1.11.6-HY-KO.zip

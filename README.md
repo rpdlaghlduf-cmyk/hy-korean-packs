@@ -2,6 +2,9 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [CloudCompare 2.14.0](./packs/CloudCompare/CloudCompare/2.14.0/CloudCompare-2.14.0-HY-KO.zip) · Windows x64 2.14.0 압축판 · ASCII 좌표와 색상 지정 등 27개 보완 · [원본](https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.0)
+- [Kdenlive 26.12.0](./packs/KDE/kdenlive/26.12.0/Kdenlive-26.12.0-HY-KO.zip) · 한국어 보완팩 · 클립 지속 시간과 자막, 키프레임 등 57개 추가 · [원본](https://github.com/KDE/kdenlive/releases/tag/v26.12.0)
+- [Workrave v1_11_6](./packs/rcaelers/workrave/v1_11_6/Workrave-1.11.6-HY-KO.zip) · Windows 설치판 · 휴식 타이머와 연기 버튼 등 89개 문구 보완 · [원본](https://github.com/rcaelers/workrave/releases/tag/v1_11_6)
 - [Celestia 1.6.4](./packs/CelestiaProject/Celestia/1.6.4/Celestia-1.6.4-HY-KO.zip) · Windows 1.6.4 전용 · 즐겨찾기 및 URL 경고 4개 추가 · [원본](https://github.com/CelestiaProject/Celestia/releases/tag/1.6.4)
 - [OpenRefine 3.10.1](./packs/OpenRefine/OpenRefine/3.10.1/OpenRefine-3.10.1-HY-KO-CSV.zip) · Windows Java 포함 ZIP판 · CSV 불러오기와 공백 정리, 내보내기 등 161개 문구 보완 · [원본](https://github.com/OpenRefine/OpenRefine/releases/tag/3.10.1)
 - [Frescobaldi 4.0.8](./packs/frescobaldi/frescobaldi/4.0.8/Frescobaldi-4.0.8-HY-KO.zip) · 한국어 보완팩 · 도돌이표 3개와 내장 도움말 48개 추가 · [원본](https://github.com/frescobaldi/frescobaldi/releases/tag/v4.0.8)
