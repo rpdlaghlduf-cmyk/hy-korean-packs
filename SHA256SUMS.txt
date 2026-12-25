@@ -128,3 +128,5 @@ dcfb8821528984c4a1c362e1aa7906271352996d3c468bff3516adeace5dbb9a  packs/bcuninst
 5cf5200807384d9c815d14ece8916308591a01beb97dc7f8123d78a27ddb3cde  packs/bleachbit/bleachbit/v6.0.6/BleachBit-v6.0.6-HY-KO.zip
 5aa2835a06a1dc522d817f31762e832df7bb7e57a36d1473de580416e9b987da  packs/keepassxreboot/keepassxc/2.8.0/KeePassXC-2.8.0-HY-KO.zip
 aab06cfb55665fbb4cfa894261894f29261c605b6f0d9b9a3b9ba7834f980cad  packs/henrypp/memreduct/v.3.5.2/MemReduct-3.5.2-HY-KO.zip
+513a0b0978c629c8f06b3079c2a809035efba447b38a43a1084ca23cf16557f4  packs/quodlibet/quodlibet/4.7.1/QuodLibet-4.7.1-HY-KO.zip
+fe2413da07bfb6cd2c41fc7f1b69e878d3ffe9c52cadb8af4018868686d26614  packs/bgrabitmap/lazpaint/v7.3/LazPaint-7.3-HY-KO.zip

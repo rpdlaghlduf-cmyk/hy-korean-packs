@@ -2,6 +2,8 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [Quod Libet 4.7.1](./packs/quodlibet/quodlibet/4.7.1/QuodLibet-4.7.1-HY-KO.zip) · 한국어 보완팩 · 대기열, 검색, 재생 등 254개 추가 · [원본](https://github.com/quodlibet/quodlibet/releases/tag/release-4.7.1)
+- [LazPaint v7.3](./packs/bgrabitmap/lazpaint/v7.3/LazPaint-7.3-HY-KO.zip) · 한국어 언어팩 · 본체 850개와 보조 리소스 42개 · [원본](https://github.com/bgrabitmap/lazpaint/releases/tag/v7.3)
 - [KeePassXC 2.8.0](./packs/keepassxreboot/keepassxc/2.8.0/KeePassXC-2.8.0-HY-KO.zip) · 한국어 보완팩 · 6곳에 빠진 4개 문구 추가 · [원본](https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0)
 - [Mem Reduct v.3.5.2](./packs/henrypp/memreduct/v.3.5.2/MemReduct-3.5.2-HY-KO.zip) · 한국어 보완팩 · 보기와 한 번 클릭 메뉴 추가 · [원본](https://github.com/henrypp/memreduct/releases/tag/v.3.5.2)
 - [BleachBit v6.0.6](./packs/bleachbit/bleachbit/v6.0.6/BleachBit-v6.0.6-HY-KO.zip) · 한국어 보완팩 · 누락 3개 추가, 오역 3개 수정 · [원본](https://github.com/bleachbit/bleachbit/releases/tag/v6.0.6)
