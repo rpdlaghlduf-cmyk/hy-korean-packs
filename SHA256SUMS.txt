@@ -113,3 +113,13 @@ db8e29259b329ab7ed7ece4e944a7eb28842fcc5e18fc2a6443f4de3f8056c2d  packs/t1m0thyj
 ee30981263d63b21c51a1b5f996b792e913e2ccdc31219434ebcab48564129e0  packs/huynhsontung/screenbox/v0.25.1/Screenbox-v0.25.1-HY-KO-guide.zip
 69d69b5db33e38062ec2ff1a70b8f9d6005c1378c1168237477328c34ea55c14  packs/super-productivity/super-productivity/v20.4.0/super-productivity-v20.4.0-HY-KO-guide.zip
 0c697efc10d4be71a61d6d4367332d09fa9e868cc2e5796bad2e57889b6a7309  packs/seerge/g-helper/v0.291/g-helper-v0.291-HY-KO-guide.zip
+9ad83e8bf69652d3f3c7a243563611b0e24617383b533abff107008c2cd1af43  packs/exeldro/obs-audio-monitor/0.10.1/obs-audio-monitor-0.10.1-HY-KO.zip
+cdaada6fe7e7c070ca23f98dc14b98acbff1954cd5e6c8d6f9532b7c1da79094  packs/flow-launcher/flow.launcher/v2.1.4/Flow.Launcher-v2.1.4-HY-KO.zip
+253a64177ac85d1c72947638fd0ff07fc37ff26011d30f484df3c89849a32000  packs/peazip/peazip/11.5.0/PeaZip-11.5.0-HY-KO.zip
+da7b0537c64e4050108f05f04398c4b1f51187f0d992833ecdddf941bc4d113c  packs/greenshot/greenshot/v1.3.328/greenshot-v1.3.328-HY-KO.zip
+40ed2ec0ff8fb83218b1aed37fa7e67567207cf32e604cb916911a351ff4f75c  packs/marticliment/elevenclock/4.4.1.1/ElevenClock-4.4.1.1-HY-KO.zip
+d244075745e06b0468e0adea3b9cbb8c19d78fd94975c66cf4c722c857e8e34c  packs/nickemanarin/screentogif/2.43.2/ScreenToGif-2.43.2-HY-KO.zip
+3728bb58803d9196a37b7274abcf772e614ca5e19f8399c6154bef67d8da3475  packs/file-new-project/eartrumpet/3e76d9128/EarTrumpet-3e76d9128-HY-Menu-KO.zip
+8684d11de4ba0c59bcfe29f4c801e54751d6f40e0224f94585006975c9e064d8  packs/lively-community/lively/v2.2.1.0/lively-v2.2.1.0-HY-Menu-KO.zip
+dcfb8821528984c4a1c362e1aa7906271352996d3c468bff3516adeace5dbb9a  packs/bcuninstaller/bulk-crap-uninstaller/v6.3/Bulk-Crap-Uninstaller-v6.3-HY-Menu-KO.zip
+85ca3827d5cf9a5a995b98230bff390d05f2a9026797c232f9aaaf949b9dec0c  packs/mifi/lossless-cut/v3.70.2/lossless-cut-v3.70.2-HY-Menu-KO.zip

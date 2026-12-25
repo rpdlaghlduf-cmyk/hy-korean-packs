@@ -2,6 +2,16 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [OBS Audio Monitor 0.10.1](./packs/exeldro/obs-audio-monitor/0.10.1/obs-audio-monitor-0.10.1-HY-KO.zip) · 한글팩 · 40개 항목 번역 · [원본](https://github.com/exeldro/obs-audio-monitor/releases/tag/0.10.1)
+- [Flow Launcher v2.1.4](./packs/flow-launcher/flow.launcher/v2.1.4/Flow.Launcher-v2.1.4-HY-KO.zip) · 한국어 보완팩 · 173개 항목 보완 · [원본](https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4)
+- [PeaZip 11.5.0](./packs/peazip/peazip/11.5.0/PeaZip-11.5.0-HY-KO.zip) · 한국어 보완팩 · 4개 항목 보완 · [원본](https://github.com/peazip/PeaZip/releases/tag/11.5.0)
+- [Greenshot v1.3.328](./packs/greenshot/greenshot/v1.3.328/greenshot-v1.3.328-HY-KO.zip) · 한국어 보완팩 · 5개 항목 보완 · [원본](https://github.com/Greenshot/greenshot/releases/tag/v1.3.328)
+- [ElevenClock 4.4.1.1](./packs/marticliment/elevenclock/4.4.1.1/ElevenClock-4.4.1.1-HY-KO.zip) · 한국어 보완팩 · 6개 항목 보완 · [원본](https://github.com/marticliment/ElevenClock/releases/tag/4.4.1.1)
+- [ScreenToGif 2.43.2](./packs/nickemanarin/screentogif/2.43.2/ScreenToGif-2.43.2-HY-KO.zip) · 한국어 보완팩 · 589개 항목 보완 · [원본](https://github.com/NickeManarin/ScreenToGif/releases/tag/2.43.2)
+- [EarTrumpet Store](./packs/file-new-project/eartrumpet/3e76d9128/EarTrumpet-3e76d9128-HY-Menu-KO.zip) · 한국어 메뉴표 · 20개 항목 풀이 · [원본](https://apps.microsoft.com/detail/9nblggh516xp)
+- [Lively Wallpaper v2.2.1.0](./packs/lively-community/lively/v2.2.1.0/lively-v2.2.1.0-HY-Menu-KO.zip) · 한국어 메뉴표 · 20개 항목 풀이 · [원본](https://github.com/lively-community/lively/releases/tag/v2.2.1.0)
+- [BCUninstaller v6.3](./packs/bcuninstaller/bulk-crap-uninstaller/v6.3/Bulk-Crap-Uninstaller-v6.3-HY-Menu-KO.zip) · 한국어 메뉴표 · 20개 항목 풀이 · [원본](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/tag/v6.3)
+- [LosslessCut v3.70.2](./packs/mifi/lossless-cut/v3.70.2/lossless-cut-v3.70.2-HY-Menu-KO.zip) · 한국어 메뉴표 · 27개 항목 풀이 · [원본](https://github.com/mifi/lossless-cut/releases/tag/v3.70.2)
 - [MusicPlayer2 V2.78](./packs/zhongyang219/musicplayer2/V2.78/MusicPlayer2-V2.78-HY-KO.zip) · 한글팩 · 1,325개 항목 번역 · [원본](https://github.com/zhongyang219/MusicPlayer2/releases/tag/V2.78)
 - [TrafficMonitor V1.86](./packs/zhongyang219/trafficmonitor/V1.86/TrafficMonitor-V1.86-HY-KO.zip) · 한글팩 · 428개 항목 번역 · [원본](https://github.com/zhongyang219/TrafficMonitor/releases/tag/V1.86)
 - [NeeView 46.3](./packs/neelabo/neeview/46.3/NeeView-46.3-HY-KO.zip) · 한국어 보완팩 · 27개 항목 보완 · [원본](https://github.com/neelabo/NeeView/releases/tag/46.3)
