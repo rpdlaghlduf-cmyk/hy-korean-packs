@@ -153,3 +153,6 @@ f8f0679a5a3694f82bca7e8deadf3c7b2bb70747ca68e4ffa3a1e238a51b33fe  packs/synfig/s
 2e7c78db37007285900877fa5744795ef75d47428e5d7c245a994c5973128969  packs/Stellarium/stellarium/v26.3/Stellarium-26.3-HY-KO.zip
 7ac7f0f0241cf4f9115ce714da48a0a10418b367f977a72c535ccdf0386114b5  packs/videolan/vlc/3.0.24/VLC-3.0.24-HY-KO.zip
 972d43ec836e4752db2784bf4bdf87b4ba4797d138b9ce28c53c8e86ffa808d3  packs/jendrikseipp/rednotebook/v2.43/RedNotebook-2.43-HY-KO.zip
+72a0e1ea90064eed298958273cee6132ad4f08acb39e605462b9c9280fe912ba  packs/CelestiaProject/Celestia/1.6.4/Celestia-1.6.4-HY-KO.zip
+85630ee97cf221962d1820d746a161c003b65eafe2de006067ff8d7123304850  packs/OpenRefine/OpenRefine/3.10.1/OpenRefine-3.10.1-HY-KO-CSV.zip
+f8de0da16aef3454f6c8bb15b5971833ab128bafeb9a0c57cff27a5a873076b9  packs/frescobaldi/frescobaldi/4.0.8/Frescobaldi-4.0.8-HY-KO.zip

@@ -2,6 +2,9 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [Celestia 1.6.4](./packs/CelestiaProject/Celestia/1.6.4/Celestia-1.6.4-HY-KO.zip) · Windows 1.6.4 전용 · 즐겨찾기 및 URL 경고 4개 추가 · [원본](https://github.com/CelestiaProject/Celestia/releases/tag/1.6.4)
+- [OpenRefine 3.10.1](./packs/OpenRefine/OpenRefine/3.10.1/OpenRefine-3.10.1-HY-KO-CSV.zip) · Windows Java 포함 ZIP판 · CSV 불러오기와 공백 정리, 내보내기 등 161개 문구 보완 · [원본](https://github.com/OpenRefine/OpenRefine/releases/tag/3.10.1)
+- [Frescobaldi 4.0.8](./packs/frescobaldi/frescobaldi/4.0.8/Frescobaldi-4.0.8-HY-KO.zip) · 한국어 보완팩 · 도돌이표 3개와 내장 도움말 48개 추가 · [원본](https://github.com/frescobaldi/frescobaldi/releases/tag/v4.0.8)
 - [Stellarium v26.3](./packs/Stellarium/stellarium/v26.3/Stellarium-26.3-HY-KO.zip) · 한국어 보완팩 · 천체 검색과 궤도, 격자, 설정 등 82개 추가 · [원본](https://github.com/Stellarium/stellarium/releases/tag/v26.3)
 - [VLC media player 3.0.24](./packs/videolan/vlc/3.0.24/VLC-3.0.24-HY-KO.zip) · 한국어 보완팩 · RIST 스트림 설정과 미디어 처리 등 22개 추가 · [원본](https://github.com/videolan/vlc/releases/tag/3.0.24)
 - [RedNotebook v2.43](./packs/jendrikseipp/rednotebook/v2.43/RedNotebook-2.43-HY-KO.zip) · Windows ZIP 전용 · 날짜별 일지, 태그, 내보내기 등 69개 문구 보완 · [원본](https://github.com/jendrikseipp/rednotebook/releases/tag/v2.43)
