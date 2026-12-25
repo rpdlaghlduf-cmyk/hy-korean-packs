@@ -2,6 +2,10 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [PrusaSlicer 2.9.8](./packs/Prusa3D/PrusaSlicer/2.9.8/PrusaSlicer-2.9.8-HY-KO.zip) · 한국어 보완팩 · 설정 스냅샷과 프로젝트 메뉴 56개 보완 · [원본](https://github.com/Prusa3D/PrusaSlicer/releases/tag/version_2.9.8)
+- [PhotoFlare 1.7.6](./packs/PhotoFlare/photoflare/1.7.6/PhotoFlare-1.7.6-HY-KO.zip) · 한국어 보완팩 · 일괄 처리 요약과 필터, 눈금자, 이미지 속성 등 77개 추가 · [원본](https://github.com/PhotoFlare/photoflare/releases/tag/v1.7.6)
+- [Geany 2.1.0](./packs/geany/geany/2.1.0/Geany-2.1-HY-KO.zip) · Windows 설치판 · 찾기와 바꾸기, 탭 및 자동 완성 등 문구 91개 보완 · [원본](https://github.com/geany/geany/releases/tag/2.1.0)
+- [Thonny v5.0.1](./packs/thonny/thonny/v5.0.1/Thonny-5.0.1-HY-KO.zip) · 한국어 보완팩 · 파일 저장, 자동 완성, 가상 환경 등 미번역 93개 추가 · [원본](https://github.com/thonny/thonny/releases/tag/v5.0.1)
 - [LibreCAD v2.2.1.6](./packs/LibreCAD/LibreCAD/v2.2.1.6/LibreCAD-2.2.1.6-HY-KO.zip) · 한국어 보완팩 · 도형, 색상, 파일, 편집 명칭 66개 번역 · [원본](https://github.com/LibreCAD/LibreCAD/releases/tag/v2.2.1.6)
 - [LMMS 1.2.2](./packs/LMMS/lmms/1.2.2/LMMS-1.2.2-HY-KO.zip) · 한국어 보완팩 · 피아노-롤, 오토메이션, 설정과 내보내기 등 76개 추가 · [원본](https://github.com/LMMS/lmms/releases/tag/v1.2.2)
 - [GoldenDict-ng v26.11.3](./packs/xiaoyifang/goldendict-ng/v26.11.3/GoldenDict-ng-26.11.3-HY-KO.zip) · 한국어 보완팩 · 본문 검색, 즐겨찾기, 검색 기록 등 66개 교정 · [원본](https://github.com/xiaoyifang/goldendict-ng/releases/tag/v26.11.3)

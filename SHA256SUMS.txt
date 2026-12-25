@@ -141,3 +141,7 @@ daca820ddb1ffb45c5d5c177f0a03beb1a38a7902bd69d38ad0bcbb61061adac  packs/blender/
 50f7001e3f43dcf687a967a648414ca76cd0d200de74623eebeb5fbe947ec521  packs/LMMS/lmms/1.2.2/LMMS-1.2.2-HY-KO.zip
 d34e7abf6fd376f8bb94b82b3045a33a621e2eedab74a77a39325ddf9ca19b30  packs/xiaoyifang/goldendict-ng/v26.11.3/GoldenDict-ng-26.11.3-HY-KO.zip
 125de698793d168c18a188b1dc0e0bc677018f5c0d258151749962216695df57  packs/duplicati/duplicati/v2.4.1.2_stable_2026-11-30/Duplicati-2.4.1.2-HY-KO.zip
+dd77dadbbb5a4648b3405943251e469bc72d98e902acf3c380d0c8ee73c5f7be  packs/Prusa3D/PrusaSlicer/2.9.8/PrusaSlicer-2.9.8-HY-KO.zip
+7765ab5ca3ad6012965ed00ca3be574ea6f1d84e621c1958107c5a46175ddd3a  packs/PhotoFlare/photoflare/1.7.6/PhotoFlare-1.7.6-HY-KO.zip
+71f76245dab5c027e107ab0389cf573733383b231203f7bd137aec13c51def07  packs/geany/geany/2.1.0/Geany-2.1-HY-KO.zip
+67cf88bcd3df226b31ecb39e00dc9d27fe68cdaef28f58fe004836d671903bb7  packs/thonny/thonny/v5.0.1/Thonny-5.0.1-HY-KO.zip
