@@ -103,3 +103,13 @@ a4c8cc0f8fdd92321ce5ee047ab1e9663eadab153deeb43248a3052efedbf2ff  EasyHome3D-HY-
 9afb8daff7926ebe8de99fbebce97d23ecb495583c87cb739b9b2d32ed4a4928  Zed-HY-KO-reference.zip
 dd6218e4df4cead25bc135218d2107a398b6cef269d5b5a90ba46ab14d8b29f7  LightCraft-HY-KO-source.zip
 4403d473886e64506e556ee6df406bdb4a65111228e7f7cd7cfd256f2fe5d216  packs/ramonunch/altsnap/1.68/AltSnap-1.68-HY-KO.zip
+e45af4d3d20d4e624cb68ee600b162b3357723fc64b3d1cd12ee9d531a3c0a56  packs/zhongyang219/musicplayer2/V2.78/MusicPlayer2-V2.78-HY-KO.zip
+710e3e6482a7b9a6e684a342d3f011c587e168ca7137ee3e28fe7e6fce49aa38  packs/zhongyang219/trafficmonitor/V1.86/TrafficMonitor-V1.86-HY-KO.zip
+e6281f63e64236ffee97e10fc3ec570db07e2030f68571db46c223581fc36640  packs/neelabo/neeview/46.3/NeeView-46.3-HY-KO.zip
+2c5746a153296b4c397488ad14ed2f539d90eef1d925fa5853edca9fe1a81909  packs/sabrogden/ditto/3.25.113.0/Ditto-3.25.113.0-HY-KO.zip
+baa4c8cb3d403ea60106b334f0c5b5d91622c8fb59178b880e41b68609387f51  packs/devolutions/unigetui/v2027.1.0/UniGetUI-v2027.1.0-HY-KO.zip
+a4e8b6457b68fe13fdd9ebdb652460b0f31696038622479624ac8d288c49e46c  packs/vladelaina/catime/v1.6.2/Catime-v1.6.2-HY-KO-guide.zip
+db8e29259b329ab7ed7ece4e944a7eb28842fcc5e18fc2a6443f4de3f8056c2d  packs/t1m0thyj/windynamicdesktop/v5.7.0/WinDynamicDesktop-v5.7.0-HY-KO-guide.zip
+ee30981263d63b21c51a1b5f996b792e913e2ccdc31219434ebcab48564129e0  packs/huynhsontung/screenbox/v0.25.1/Screenbox-v0.25.1-HY-KO-guide.zip
+69d69b5db33e38062ec2ff1a70b8f9d6005c1378c1168237477328c34ea55c14  packs/super-productivity/super-productivity/v20.4.0/super-productivity-v20.4.0-HY-KO-guide.zip
+0c697efc10d4be71a61d6d4367332d09fa9e868cc2e5796bad2e57889b6a7309  packs/seerge/g-helper/v0.291/g-helper-v0.291-HY-KO-guide.zip

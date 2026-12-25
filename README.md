@@ -2,6 +2,16 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [MusicPlayer2 V2.78](./packs/zhongyang219/musicplayer2/V2.78/MusicPlayer2-V2.78-HY-KO.zip) · 한글팩 · 1,325개 항목 번역 · [원본](https://github.com/zhongyang219/MusicPlayer2/releases/tag/V2.78)
+- [TrafficMonitor V1.86](./packs/zhongyang219/trafficmonitor/V1.86/TrafficMonitor-V1.86-HY-KO.zip) · 한글팩 · 428개 항목 번역 · [원본](https://github.com/zhongyang219/TrafficMonitor/releases/tag/V1.86)
+- [NeeView 46.3](./packs/neelabo/neeview/46.3/NeeView-46.3-HY-KO.zip) · 한국어 보완팩 · 27개 항목 보완 · [원본](https://github.com/neelabo/NeeView/releases/tag/46.3)
+- [Ditto 3.25.113.0](./packs/sabrogden/ditto/3.25.113.0/Ditto-3.25.113.0-HY-KO.zip) · 한국어 보완팩 · 53개 항목 보완 · [원본](https://github.com/sabrogden/Ditto/releases/tag/3.25.113.0)
+- [UniGetUI v2027.1.0](./packs/devolutions/unigetui/v2027.1.0/UniGetUI-v2027.1.0-HY-KO.zip) · 한국어 보완팩 · 23개 항목 보완 · [원본](https://github.com/Devolutions/UniGetUI/releases/tag/v2027.1.0)
+- [Catime v1.6.2](./packs/vladelaina/catime/v1.6.2/Catime-v1.6.2-HY-KO-guide.zip) · 한국어 메뉴표 · 영문 메뉴 20개와 한글 풀이 · [원본](https://github.com/vladelaina/Catime/releases/tag/v1.6.2)
+- [WinDynamicDesktop v5.7.0](./packs/t1m0thyj/windynamicdesktop/v5.7.0/WinDynamicDesktop-v5.7.0-HY-KO-guide.zip) · 한국어 메뉴표 · 영문 메뉴 20개와 한글 풀이 · [원본](https://github.com/t1m0thyj/WinDynamicDesktop/releases/tag/v5.7.0)
+- [Screenbox v0.25.1](./packs/huynhsontung/screenbox/v0.25.1/Screenbox-v0.25.1-HY-KO-guide.zip) · 한국어 메뉴표 · 영문 메뉴 20개와 한글 풀이 · [원본](https://github.com/huynhsontung/Screenbox/releases/tag/v0.25.1)
+- [Super Productivity v20.4.0](./packs/super-productivity/super-productivity/v20.4.0/super-productivity-v20.4.0-HY-KO-guide.zip) · 한국어 메뉴표 · 영문 메뉴 20개와 한글 풀이 · [원본](https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0)
+- [G-Helper v0.291](./packs/seerge/g-helper/v0.291/g-helper-v0.291-HY-KO-guide.zip) · 한국어 메뉴표 · 영문 메뉴 20개와 한글 풀이 · [원본](https://github.com/seerge/g-helper/releases/tag/v0.291)
 - [AltSnap 1.68](./packs/ramonunch/altsnap/1.68/AltSnap-1.68-HY-KO.zip) · Windows x64 포터블용 · 공식 한국어 파일에 메뉴 12개 추가 · [원본](https://github.com/RamonUnch/AltSnap/releases/tag/1.68)
 
 [적용법과 복구 순서](https://hydesklab.wordpress.com/korean-language-packs/) · [기존 203개 프로젝트 확인표](./INDEX.md) · [ZIP별 SHA-256](./SHA256SUMS.txt)
