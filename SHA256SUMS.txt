@@ -145,3 +145,5 @@ dd77dadbbb5a4648b3405943251e469bc72d98e902acf3c380d0c8ee73c5f7be  packs/Prusa3D/
 7765ab5ca3ad6012965ed00ca3be574ea6f1d84e621c1958107c5a46175ddd3a  packs/PhotoFlare/photoflare/1.7.6/PhotoFlare-1.7.6-HY-KO.zip
 71f76245dab5c027e107ab0389cf573733383b231203f7bd137aec13c51def07  packs/geany/geany/2.1.0/Geany-2.1-HY-KO.zip
 67cf88bcd3df226b31ecb39e00dc9d27fe68cdaef28f58fe004836d671903bb7  packs/thonny/thonny/v5.0.1/Thonny-5.0.1-HY-KO.zip
+b422577a64ffe4a20079eaeb3530657c50b695729871f829d14c69cba90cd520  packs/hydrogen-music/hydrogen/1.2.7/Hydrogen-1.2.7-HY-KO.zip
+6ae770cb5c36072331c2e4e8ff4345175ba5b07d9b354100ff231c2da12bcc4c  packs/freeplane/freeplane/release-1.13.5/Freeplane-1.13.5-HY-KO.zip

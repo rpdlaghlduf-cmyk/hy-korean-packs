@@ -2,6 +2,8 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [Hydrogen 1.2.7](./packs/hydrogen-music/hydrogen/1.2.7/Hydrogen-1.2.7-HY-KO.zip) · 부분 한글팩 · 메뉴와 재생 제어, 자동 저장 설정 등 209개 번역 · [원본](https://github.com/hydrogen-music/hydrogen/releases/tag/1.2.7)
+- [Freeplane release-1.13.5](./packs/freeplane/freeplane/release-1.13.5/Freeplane-1.13.5-HY-KO.zip) · 한국어 보완팩 · 개요 패널, 노드 선택, 보기 설정 등 97개 추가 · [원본](https://github.com/freeplane/freeplane/releases/tag/release-1.13.5)
 - [PrusaSlicer 2.9.8](./packs/Prusa3D/PrusaSlicer/2.9.8/PrusaSlicer-2.9.8-HY-KO.zip) · 한국어 보완팩 · 설정 스냅샷과 프로젝트 메뉴 56개 보완 · [원본](https://github.com/Prusa3D/PrusaSlicer/releases/tag/version_2.9.8)
 - [PhotoFlare 1.7.6](./packs/PhotoFlare/photoflare/1.7.6/PhotoFlare-1.7.6-HY-KO.zip) · 한국어 보완팩 · 일괄 처리 요약과 필터, 눈금자, 이미지 속성 등 77개 추가 · [원본](https://github.com/PhotoFlare/photoflare/releases/tag/v1.7.6)
 - [Geany 2.1.0](./packs/geany/geany/2.1.0/Geany-2.1-HY-KO.zip) · Windows 설치판 · 찾기와 바꾸기, 탭 및 자동 완성 등 문구 91개 보완 · [원본](https://github.com/geany/geany/releases/tag/2.1.0)
