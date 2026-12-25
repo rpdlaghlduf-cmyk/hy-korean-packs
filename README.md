@@ -2,6 +2,9 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [Stellarium v26.3](./packs/Stellarium/stellarium/v26.3/Stellarium-26.3-HY-KO.zip) · 한국어 보완팩 · 천체 검색과 궤도, 격자, 설정 등 82개 추가 · [원본](https://github.com/Stellarium/stellarium/releases/tag/v26.3)
+- [VLC media player 3.0.24](./packs/videolan/vlc/3.0.24/VLC-3.0.24-HY-KO.zip) · 한국어 보완팩 · RIST 스트림 설정과 미디어 처리 등 22개 추가 · [원본](https://github.com/videolan/vlc/releases/tag/3.0.24)
+- [RedNotebook v2.43](./packs/jendrikseipp/rednotebook/v2.43/RedNotebook-2.43-HY-KO.zip) · Windows ZIP 전용 · 날짜별 일지, 태그, 내보내기 등 69개 문구 보완 · [원본](https://github.com/jendrikseipp/rednotebook/releases/tag/v2.43)
 - [OpenBoard 1.7.7](./packs/OpenBoard-org/OpenBoard/1.7.7/OpenBoard-1.7.7-HY-KO.zip) · 한국어 보완팩 · 배경 격자와 PDF 출력, 문서와 단축키 등 70개 추가 · [원본](https://github.com/OpenBoard-org/OpenBoard/releases/tag/v1.7.7)
 - [GnuCash 5.18](./packs/gnucash/gnucash/5.18/GnuCash-5.18-HY-KO-Charts.zip) · Windows 설치판 · 선 차트 점 모양과 도구 설명 등 30개 문구 보완 · [원본](https://github.com/gnucash/gnucash/releases/tag/5.18)
 - [Synfig Studio v1.4.5](./packs/synfig/synfig/v1.4.5/SynfigStudio-1.4.5-HY-KO.zip) · 한국어 보완팩 · 단축키, 모서리, 뼈대 연결 등 24개 추가 · [원본](https://github.com/synfig/synfig/releases/tag/v1.4.5)
