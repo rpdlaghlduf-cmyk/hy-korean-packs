@@ -2,6 +2,7 @@
 
 ## 윈도우 한글팩 새 소식
 
+- [BleachBit v6.0.6](./packs/bleachbit/bleachbit/v6.0.6/BleachBit-v6.0.6-HY-KO.zip) · 한국어 보완팩 · 누락 3개 추가, 오역 3개 수정 · [원본](https://github.com/bleachbit/bleachbit/releases/tag/v6.0.6)
 - [JPEGView v1.3.46](./packs/sylikc/jpegview/v1.3.46/JPEGView-v1.3.46-HY-KO.zip) · 한국어 보완팩 · EXIF 표시 두 항목 보완 · [원본](https://github.com/sylikc/jpegview/releases/tag/v1.3.46)
 - [Deskflow v1.27.0](./packs/deskflow/deskflow/v1.27.0/Deskflow-v1.27.0-HY-KO.zip) · 한국어 보완팩 · 미완료 110개 검토, 44개 문구 수정 · [원본](https://github.com/deskflow/deskflow/releases/tag/v1.27.0)
 - [OBS Audio Monitor 0.10.1](./packs/exeldro/obs-audio-monitor/0.10.1/obs-audio-monitor-0.10.1-HY-KO.zip) · 한글팩 · 40개 항목 번역 · [원본](https://github.com/exeldro/obs-audio-monitor/releases/tag/0.10.1)
