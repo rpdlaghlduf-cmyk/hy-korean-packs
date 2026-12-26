@@ -2,6 +2,11 @@
 
 ## 윈도우 한글팩 새 소식
 
+2026-12-26 · OBS Studio와 AppFlowy는 한국어를 기본 지원합니다. 아래 두 파일은 윈도우 ZIP 버전에 일부 메뉴 번역을 더합니다.
+
+- [OBS Studio 33.0.3](./packs/obsproject/obs-studio/33.0.3/OBSStudio-33.0.3-HY-KO.zip) · 녹화본 리먹싱과 비율 필터링, 디인터레이싱 7개 · [원본](https://github.com/obsproject/obs-studio/releases/tag/33.0.3)
+- [AppFlowy 0.16.0](./packs/appflowy-io/AppFlowy/0.16.0/AppFlowy-0.16.0-HY-KO.zip) · 문서 목차와 표시 옵션 5개 · [원본](https://github.com/appflowy-io/AppFlowy/releases/tag/0.16.0)
+
 2026-12-26 추가 10종 · 설치 위치는 ZIP 안의 HY-KO 폴더에 적었습니다. Dia와 Gnumeric은 Windows MSYS2 UCRT64용입니다.
 
 - [GIMP 3.2.8](./packs/GNOME/gimp/3.2.8/GIMP-3.2.8-HY-KO.zip) · 확대 품질과 흐림, 픽셀화 필터 등 256개 추가 · [원본](https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe)

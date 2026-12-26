@@ -179,3 +179,5 @@ b5613e4aef1397e5f538cd53f43cd603c32816d407dbc8a4b5b89152237bbd77  packs/transmis
 3ceb3d0032cf3cb3ef87ca016c69c34f877351bb07bb07304d36903a9a320c4b  packs/KDE/labplot/3.0.0/LabPlot-3.0.0-HY-KO.zip
 4afbfe23b32d8a71072c66e46c093d5d3be47ae69d4bdad298e70e7d8bde7457  packs/scribusproject/scribus/1.6.6/Scribus-1.6.6-HY-KO.zip
 c70992353bf871f08d4a6debb376fbdffa814e52055d86193cfc737e51e53f49  packs/GNOME/gimp/3.2.8/GIMP-3.2.8-HY-KO.zip
+d08ea90fdde2480816b562681bc2d0663aa8cfd164add9ef4ba882f55f873d8f  packs/obsproject/obs-studio/33.0.3/OBSStudio-33.0.3-HY-KO.zip
+aa18e32de1cc6e0a062ae369a8b9d6d9deafdaa8594c356ed665011de19ac01a  packs/appflowy-io/AppFlowy/0.16.0/AppFlowy-0.16.0-HY-KO.zip
