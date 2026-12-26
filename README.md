@@ -2,6 +2,19 @@
 
 ## 윈도우 한글팩 새 소식
 
+2026-12-26 추가 10종 · 설치 위치는 ZIP 안의 HY-KO 폴더에 적었습니다. Dia와 Gnumeric은 Windows MSYS2 UCRT64용입니다.
+
+- [GIMP 3.2.8](./packs/GNOME/gimp/3.2.8/GIMP-3.2.8-HY-KO.zip) · 확대 품질과 흐림, 픽셀화 필터 등 256개 추가 · [원본](https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe)
+- [Scribus 1.6.6](./packs/scribusproject/scribus/1.6.6/Scribus-1.6.6-HY-KO.zip) · 텍스트 프레임 연결과 출력 미리보기, PDF 설정 등 328개 추가 · [원본](https://sourceforge.net/projects/scribus/files/scribus/1.6.6/)
+- [LabPlot 3.0.0](./packs/KDE/labplot/3.0.0/LabPlot-3.0.0-HY-KO.zip) · 데이터 붙여넣기, 산점도와 축 확대 등 346개 추가 · [원본](https://download.kde.org/stable/labplot/labplot-3.0.0-x86_64-setup.exe)
+- [GNU Octave 11.3.0](./packs/GNU-Octave/octave/11.3.0/GNUOctave-11.3.0-HY-KO.zip) · 명령 창과 작업 공간, 편집기 등 375개 추가 · [원본](https://github.com/GNU-Octave/octave/releases/tag/release-11-3-0)
+- [Git Cola 4.20.1](./packs/git-cola/git-cola/4.20.1/GitCola-4.20.1-HY-KO.zip) · 줄 단위 스테이징과 변경 기록 등 350개 추가 · [원본](https://github.com/git-cola/git-cola/releases/tag/v4.20.1)
+- [Qt Creator 21.0.1](./packs/qt-creator/qt-creator/21.0.1/QtCreator-21.0.1-HY-KO.zip) · 텍스트 편집과 찾기, 파일 관리 등 414개 추가 · [원본](https://github.com/qt-creator/qt-creator/releases/tag/v21.0.1)
+- [Gnumeric 1.12.62-1](./packs/GNOME/gnumeric/1.12.62-1/Gnumeric-1.12.62-1-HY-KO.zip) · 인쇄 제목과 행 높이, 셀 서식 등 253개 추가 · [원본](https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-gnumeric)
+- [Dia 0.97.0.r2610.g9fcced5ed-33](./packs/GNOME/dia/0.97.0.r2610.g9fcced5ed-33/Dia-0.97.0.r2610.g9fcced5ed-33-HY-KO.zip) · 격자와 개체 맞춤, 확대와 내보내기 등 247개 추가 · [원본](https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-dia)
+- [Merkaartor 0.20.0](./packs/openstreetmap/merkaartor/0.20.0/Merkaartor-0.20.0-HY-KO.zip) · 파일 가져오기와 지도 보기, 레이어 등 309개 추가 · [원본](https://github.com/openstreetmap/merkaartor/releases/tag/0.20.0)
+- [Transmission 4.1.5](./packs/transmission/transmission/4.1.5/Transmission-4.1.5-HY-KO.zip) · 파일과 URL 열기, 세션과 트래커 설정 등 39개 추가 · [원본](https://github.com/transmission/transmission/releases/tag/4.1.5)
+
 2026-12-26 · 아래 10종은 각 ZIP의 폴더 구조가 배포본 경로와 일치합니다. 적용할 위치는 동봉한 HY-KO 폴더의 안내를 확인하세요.
 
 - [ksnip 1.10.1](./packs/ksnip/ksnip/1.10.1/ksnip-1.10.1-HY-KO.zip) · 영역 캡처, 클립보드와 저장 설정 등 316개 추가 · [원본](https://github.com/ksnip/ksnip/releases/tag/v1.10.1)

@@ -169,3 +169,13 @@ c2cbcde70d9742a75745ca69e64a8de8935338f5cada10765e02ff2bf6e6a8c3  packs/qgis/QGI
 f05419aa2491e17866a2bf8e922f74114f7daed9bf0c0cb01abf8d8e3562039c  packs/smplayer-dev/smplayer/26.8.29/SMPlayer-26.8.29-HY-KO.zip
 68fcbf2e913ec8aed668be4e05cf3691fb886a467de4b85c6fe2321a0eb42f72  packs/JakubMelka/PDF4QT/1.7.2.0/PDF4QT-1.7.2.0-HY-KO.zip
 f8f007359688ceecdb9e9475e3f2751919b4c6c0f2f26365c1d489e9a9f947fe  packs/ksnip/ksnip/1.10.1/ksnip-1.10.1-HY-KO.zip
+b5613e4aef1397e5f538cd53f43cd603c32816d407dbc8a4b5b89152237bbd77  packs/transmission/transmission/4.1.5/Transmission-4.1.5-HY-KO.zip
+9947587e7f9002e4b15328c163ad1b8808523e5a7e6533272434ea766e9d10c8  packs/openstreetmap/merkaartor/0.20.0/Merkaartor-0.20.0-HY-KO.zip
+994560c8b2db1f3575ad4396714ff48b3883bb2543178cb59321caee9a6569f9  packs/GNOME/dia/0.97.0.r2610.g9fcced5ed-33/Dia-0.97.0.r2610.g9fcced5ed-33-HY-KO.zip
+3095f546be51eef5a57387f5e500e9d339cd49f706d9471bae4ea29da7338f3a  packs/GNOME/gnumeric/1.12.62-1/Gnumeric-1.12.62-1-HY-KO.zip
+4577f1602fc48b6748ef265481289729cfd12c43c8fe17166b4f363f7ed102b6  packs/qt-creator/qt-creator/21.0.1/QtCreator-21.0.1-HY-KO.zip
+2538da2382ac5667943d376d5dfe621f787b008ad35e03904c71236356e374c4  packs/git-cola/git-cola/4.20.1/GitCola-4.20.1-HY-KO.zip
+03376feafb7b1ac6eeba55c06f5d8b951f8b704f77ce4df86ff1b4f9b2475634  packs/GNU-Octave/octave/11.3.0/GNUOctave-11.3.0-HY-KO.zip
+3ceb3d0032cf3cb3ef87ca016c69c34f877351bb07bb07304d36903a9a320c4b  packs/KDE/labplot/3.0.0/LabPlot-3.0.0-HY-KO.zip
+4afbfe23b32d8a71072c66e46c093d5d3be47ae69d4bdad298e70e7d8bde7457  packs/scribusproject/scribus/1.6.6/Scribus-1.6.6-HY-KO.zip
+c70992353bf871f08d4a6debb376fbdffa814e52055d86193cfc737e51e53f49  packs/GNOME/gimp/3.2.8/GIMP-3.2.8-HY-KO.zip
