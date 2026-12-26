@@ -2,6 +2,19 @@
 
 ## 윈도우 한글팩 새 소식
 
+2026-12-26 · 윈도우 프로그램 8개와 OBS 확장 기능 2개용 한글팩입니다. 각 ZIP의 HY-KO 폴더에서 대상 버전과 적용 위치를 확인할 수 있습니다.
+
+- [Sunshine 2026.914.233613](./packs/SunshineStream/Sunshine/2026.914.233613/Sunshine-2026.914.233613-HY-KO.zip) · 로그 단계와 상위 폴더 이동 등 5개 · [공식 배포처](https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613)
+- [PCSX2 2.8.2](./packs/PCSX2/pcsx2/2.8.2/PCSX2-2.8.2-HY-KO.zip) · 설정과 그래픽 옵션 등 194개 · [공식 배포처](https://github.com/PCSX2/pcsx2/releases/tag/v2.8.2)
+- [Luanti 5.18.1](./packs/luanti-org/luanti/5.18.1/Luanti-5.18.1-HY-KO.zip) · 텍스처 팩과 화면 표시 등 32개 · [공식 배포처](https://github.com/luanti-org/luanti/releases/tag/5.18.1)
+- [Inkscape 1.4.4](./packs/inkscape/inkscape/1.4.4/Inkscape-1.4.4-HY-KO.zip) · 내보내기, 캔버스와 글자 설정 등 163개 · [공식 배포처](https://inkscape.org/release/inkscape-1.4.4/windows/64-bit/compressed-7z/)
+- [KiCad 10.0.9](./packs/kicad/kicad-source-mirror/10.0.9/KiCad-10.0.9-HY-KO.zip) · 3D 모델 경로와 회로 기판 편집 등 231개 · [공식 배포처](https://www.kicad.org/download/windows/)
+- [OpenSCAD 2021.01](./packs/openscad/openscad/2021.01/OpenSCAD-2021.01-HY-KO.zip) · 파일, 미리 보기, 설계와 편집 메뉴 등 194개 · [공식 배포처](https://openscad.org/downloads.html)
+- [KStars 3.8.6-11146](./packs/KDE/kstars/3.8.6-11146/KStars-3.8.6-11146-HY-KO.zip) · 천체 검색과 별 목록, 하늘 지도 등 223개 · [공식 배포처](https://cdn.kde.org/ci-builds/education/kstars/stable-3.8.6/windows/)
+- [KMyMoney 5.2-6393](./packs/KDE/kmymoney/5.2-6393/KMyMoney-5.2-6393-HY-KO.zip) · 계좌, 거래 입력, 보고서 등 192개 · [공식 배포처](https://cdn.kde.org/ci-builds/office/kmymoney/5.2/windows/)
+- [Composite Blur 1.6.1](./packs/FiniteSingularity/obs-composite-blur/1.6.1/CompositeBlur-1.6.1-HY-KO.zip) · 흐림 방식과 마스크 등 85개 · [공식 배포처](https://github.com/FiniteSingularity/obs-composite-blur/releases/tag/v1.6.1)
+- [Advanced Scene Switcher 1.37.2](./packs/WarmUpTill/SceneSwitcher/1.37.2/AdvancedSceneSwitcher-1.37.2-HY-KO.zip) · 시작 설정, 매크로 조건과 동작 등 314개 · [공식 배포처](https://github.com/WarmUpTill/SceneSwitcher/releases/tag/1.37.2)
+
 2026-12-26 · 윈도우 64비트 ZIP 버전용 보완팩입니다. 기존 한국어 번역을 유지하고 비어 있던 문구만 채웠습니다.
 
 - [Double Commander 1.2.12](./packs/doublecmd/doublecmd/1.2.12/DoubleCommander-1.2.12-HY-KO.zip) · 날짜 제한, 세부 정보, 파일 형식과 FTP 연결 8개 · [원본](https://github.com/doublecmd/doublecmd/releases/tag/v1.2.12)

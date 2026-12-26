@@ -183,3 +183,13 @@ d08ea90fdde2480816b562681bc2d0663aa8cfd164add9ef4ba882f55f873d8f  packs/obsproje
 aa18e32de1cc6e0a062ae369a8b9d6d9deafdaa8594c356ed665011de19ac01a  packs/appflowy-io/AppFlowy/0.16.0/AppFlowy-0.16.0-HY-KO.zip
 e6f3659293e2d7f12bdd4152b0b9ec92f9541d192f28e812e2e24b6925309c5d  packs/doublecmd/doublecmd/1.2.12/DoubleCommander-1.2.12-HY-KO.zip
 878deacb24962a7d0f25e35199ee6a03d819c82cc63a9db35d805ec860c8227d  packs/Bambulab/BambuStudio/02.09.02.65/BambuStudio-02.09.02.65-HY-KO.zip
+7d65bb0926b290581c30b1504e41897b0e604b199eb84def26f90be888aaf916  packs/SunshineStream/Sunshine/2026.914.233613/Sunshine-2026.914.233613-HY-KO.zip
+0e99c887a3cf67acb315efa73a76ca3cd3ec5dfc794cb878fe72c6d5947e7113  packs/PCSX2/pcsx2/2.8.2/PCSX2-2.8.2-HY-KO.zip
+ac79b7bcfced0021b6394f87464f2ee52f7bba2c8f81261036e772d5fbde2b5b  packs/luanti-org/luanti/5.18.1/Luanti-5.18.1-HY-KO.zip
+887748a5706c11b6c1c8cc18841245f5246d5a408afb6ec86b27b834a499df30  packs/inkscape/inkscape/1.4.4/Inkscape-1.4.4-HY-KO.zip
+bdee22339848811effb3e884d8ceb9adf460995122efbaabd5f0f12a795328d5  packs/kicad/kicad-source-mirror/10.0.9/KiCad-10.0.9-HY-KO.zip
+10cb831926cb9c583b16dd9f3519d24940321bed95a72c4e55c7d9bc5e85a60c  packs/openscad/openscad/2021.01/OpenSCAD-2021.01-HY-KO.zip
+fa052a7532c53d98f6eaef17f84f92ff04455cd14abee223e7aa69846307c72a  packs/KDE/kstars/3.8.6-11146/KStars-3.8.6-11146-HY-KO.zip
+5bd8b15405265295dbe114e152f522d0466f36d1270bd538f60bc69c3fa87cbb  packs/KDE/kmymoney/5.2-6393/KMyMoney-5.2-6393-HY-KO.zip
+52214d8c1be5efa0904e45b7b6c78b4087b636de906d21a755b38e7a51e87017  packs/FiniteSingularity/obs-composite-blur/1.6.1/CompositeBlur-1.6.1-HY-KO.zip
+66dc528f339b6a3ec986b8a2e16ae36a302a21150ff0051aaee437bf68309777  packs/WarmUpTill/SceneSwitcher/1.37.2/AdvancedSceneSwitcher-1.37.2-HY-KO.zip
