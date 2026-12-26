@@ -2,6 +2,11 @@
 
 ## 윈도우 한글팩 새 소식
 
+2026-12-26 · 윈도우 64비트 ZIP 버전용 보완팩입니다. 기존 한국어 번역을 유지하고 비어 있던 문구만 채웠습니다.
+
+- [Double Commander 1.2.12](./packs/doublecmd/doublecmd/1.2.12/DoubleCommander-1.2.12-HY-KO.zip) · 날짜 제한, 세부 정보, 파일 형식과 FTP 연결 8개 · [원본](https://github.com/doublecmd/doublecmd/releases/tag/v1.2.12)
+- [Bambu Studio 02.09.02.65](./packs/Bambulab/BambuStudio/02.09.02.65/BambuStudio-02.09.02.65-HY-KO.zip) · 미리보기 색상, 마우스 회전 감도와 필라멘트 등 25개 · [원본](https://github.com/Bambulab/BambuStudio/releases/tag/v02.09.02.65)
+
 2026-12-26 · OBS Studio와 AppFlowy는 한국어를 기본 지원합니다. 아래 두 파일은 윈도우 ZIP 버전에 일부 메뉴 번역을 더합니다.
 
 - [OBS Studio 33.0.3](./packs/obsproject/obs-studio/33.0.3/OBSStudio-33.0.3-HY-KO.zip) · 녹화본 리먹싱과 비율 필터링, 디인터레이싱 7개 · [원본](https://github.com/obsproject/obs-studio/releases/tag/33.0.3)

@@ -181,3 +181,5 @@ b5613e4aef1397e5f538cd53f43cd603c32816d407dbc8a4b5b89152237bbd77  packs/transmis
 c70992353bf871f08d4a6debb376fbdffa814e52055d86193cfc737e51e53f49  packs/GNOME/gimp/3.2.8/GIMP-3.2.8-HY-KO.zip
 d08ea90fdde2480816b562681bc2d0663aa8cfd164add9ef4ba882f55f873d8f  packs/obsproject/obs-studio/33.0.3/OBSStudio-33.0.3-HY-KO.zip
 aa18e32de1cc6e0a062ae369a8b9d6d9deafdaa8594c356ed665011de19ac01a  packs/appflowy-io/AppFlowy/0.16.0/AppFlowy-0.16.0-HY-KO.zip
+e6f3659293e2d7f12bdd4152b0b9ec92f9541d192f28e812e2e24b6925309c5d  packs/doublecmd/doublecmd/1.2.12/DoubleCommander-1.2.12-HY-KO.zip
+878deacb24962a7d0f25e35199ee6a03d819c82cc63a9db35d805ec860c8227d  packs/Bambulab/BambuStudio/02.09.02.65/BambuStudio-02.09.02.65-HY-KO.zip
