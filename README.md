@@ -2,6 +2,19 @@
 
 ## 윈도우 한글팩 새 소식
 
+2026-12-26 · 아래 10종은 각 ZIP의 폴더 구조가 배포본 경로와 일치합니다. 적용할 위치는 동봉한 HY-KO 폴더의 안내를 확인하세요.
+
+- [ksnip 1.10.1](./packs/ksnip/ksnip/1.10.1/ksnip-1.10.1-HY-KO.zip) · 영역 캡처, 클립보드와 저장 설정 등 316개 추가 · [원본](https://github.com/ksnip/ksnip/releases/tag/v1.10.1)
+- [PDF4QT 1.7.2.0](./packs/JakubMelka/PDF4QT/1.7.2.0/PDF4QT-1.7.2.0-HY-KO.zip) · 페이지 구성과 이미지 최적화, 용지 설정 등 191개 추가 · [원본](https://github.com/JakubMelka/PDF4QT/releases/tag/v1.7.2.0)
+- [SMPlayer 26.8.29](./packs/smplayer-dev/smplayer/26.8.29/SMPlayer-26.8.29-HY-KO.zip) · 재생 속도 유지와 시간 표시, 재생 목록 등 63개 추가 · [원본](https://github.com/smplayer-dev/smplayer/releases/tag/v26.8.29)
+- [Audacity 4.0.2](./packs/audacity/audacity/4.0.2/Audacity-4.0.2-HY-KO.zip) · 선택 구간 내보내기, 재생과 실시간 효과 등 19개 추가 · [원본](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2)
+- [Shotcut 26.11.15](./packs/mltframework/shotcut/26.11.15/Shotcut-26.11.15-HY-KO.zip) · 오디오 믹싱과 트랙 역할, 내보내기 등 110개 추가 · [원본](https://github.com/mltframework/shotcut/releases/tag/v26.11.15)
+- [MuseScore Studio 4.7.8](./packs/MuseScore/MuseScore/4.7.8/MuseScoreStudio-4.7.8-HY-KO.zip) · 파일 변환과 가져오기, 오류 안내 등 61개 추가 · [원본](https://github.com/MuseScore/MuseScore/releases/tag/v4.7.8)
+- [OpenToonz 1.8.0](./packs/opentoonz/opentoonz/1.8.0/OpenToonz-1.8.0-HY-KO.zip) · 브러시 프리셋, 환경 설정과 작업 도구 등 143개 추가 · [원본](https://github.com/opentoonz/opentoonz/releases/tag/v1.8.0)
+- [QGIS 3.44.17](./packs/qgis/QGIS/3.44.17/QGIS-3.44.17-HY-KO.zip) · 3D 지도 범위와 선택, 레이아웃 등 101개 추가 · [원본](https://qgis.org/download/)
+- [Avogadro 2.1.0](./packs/OpenChemistry/avogadrolibs/2.1.0/Avogadro-2.1.0-HY-KO.zip) · 플러그인 목록과 속성, 색상 표시 등 52개 추가 · [원본](https://github.com/OpenChemistry/avogadrolibs/releases/tag/2.1.0)
+- [Tiled 1.12.2](./packs/mapeditor/tiled/1.12.2/Tiled-1.12.2-HY-KO.zip) · 사용자 정의 유형과 클래스, 레이어 혼합 등 116개 추가 · [원본](https://github.com/mapeditor/tiled/releases/tag/v1.12.2)
+
 - [CloudCompare 2.14.0](./packs/CloudCompare/CloudCompare/2.14.0/CloudCompare-2.14.0-HY-KO.zip) · Windows x64 2.14.0 압축판 · ASCII 좌표와 색상 지정 등 27개 보완 · [원본](https://github.com/CloudCompare/CloudCompare/releases/tag/v2.14.0)
 - [Kdenlive 26.12.0](./packs/KDE/kdenlive/26.12.0/Kdenlive-26.12.0-HY-KO.zip) · 한국어 보완팩 · 클립 지속 시간과 자막, 키프레임 등 57개 추가 · [원본](https://github.com/KDE/kdenlive/releases/tag/v26.12.0)
 - [Workrave v1_11_6](./packs/rcaelers/workrave/v1_11_6/Workrave-1.11.6-HY-KO.zip) · Windows 설치판 · 휴식 타이머와 연기 버튼 등 89개 문구 보완 · [원본](https://github.com/rcaelers/workrave/releases/tag/v1_11_6)
