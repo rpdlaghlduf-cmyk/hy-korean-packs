@@ -6,7 +6,7 @@
 - EcoPaste와 duf는 Windows x64용 한국어 빌드입니다.
 - ColorPicker와 Text Grab은 빌드용 파일입니다. Windows x64와 .NET 11 SDK에서 동봉한 빌드 절차를 검증했습니다.
 - Fastfetch는 한국어 표시 설정과 보조 실행기를 제공합니다.
-- scrcpy, Espanso, GlazeWM, pastel, Difftastic, bottom은 공식 실행 파일에 연결하는 한국어 실행기와 부분 번역 소스를 함께 제공합니다. 이 여섯 가지의 원본 소스 변경본은 빌드 검증 전입니다.
+- scrcpy, Espanso, GlazeWM, pastel, Difftastic, bottom은 공식 실행 파일에 연결하는 한국어 실행기와 부분 번역 소스를 함께 제공합니다. 여섯 가지 모두 Windows x64에서 빌드했습니다. [프로그램별 확인 결과 및 제한 사항](BUILD-KO.md)을 읽어 보세요. ZIP에는 실행기와 소스 패치가 들어 있으며 검사용 빌드는 포함하지 않았습니다.
 
 배포 파일은 HY 자체 제작 또는 비공식 수정본으로 별도 코드 서명이 없습니다. ZIP 내부의 README-KO.txt에 적용 경로와 원본 링크가 있습니다. 라이선스는 동봉한 각 프로젝트의 조건을 따릅니다.
 
